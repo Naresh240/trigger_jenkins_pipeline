@@ -11,7 +11,7 @@ pipeline {
         }
         stage("Build") {
             steps {
-                sh 'mvn clean ${params.MAVEN_GOAL}'
+                sh 'mvn clean ${MAVEN_GOAL}'
             }
         }
     }
