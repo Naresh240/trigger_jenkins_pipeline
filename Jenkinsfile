@@ -2,6 +2,10 @@ pipeline {
     agent {
         label 'springboot'
     }
+    parameters {
+        // string(name: 'MAVEN_GOAL', defaultValue: 'install', description: 'Maven goal to execute')
+        choice(name: 'MAVEN_GOAL', choices: ['install', 'package'], description: 'Maven goal to execute')
+    }
     stages {
         stage("Checkout") {
             steps {
