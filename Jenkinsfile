@@ -1,6 +1,6 @@
 pipeline {
     agent {
-        lable 'springboot'
+        label 'springboot'
     }
     stages {
         stage("Checkout") {
